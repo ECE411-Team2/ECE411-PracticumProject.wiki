@@ -23,3 +23,6 @@ Our project schedule was made through a software called Gantt Project. Here our 
 The first BOM made on behalf of a graded submission was made. This BOM can be labeled as our actual initial BOM. This will be updated accordingly. 
 
 *: Please visit 'Checkpoint 5 -> BOM' file to view our full document. 
+
+## Functional Decomposition
+This functional decomp showed a level 1 view of our calculator and its major components. There was a level 0 view of just our calculator as well. 
